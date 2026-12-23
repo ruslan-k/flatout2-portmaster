@@ -1,0 +1,30 @@
+# Never commit copyrighted FlatOut 2 game files, saves, logs, or caches
+portmaster/flatout2/gamedata/*
+!portmaster/flatout2/gamedata/PUT_YOUR_GAME_FILES_HERE.txt
+!portmaster/flatout2/gamedata/Savegame/
+portmaster/flatout2/gamedata/Savegame/*
+!portmaster/flatout2/gamedata/Savegame/device.cfg
+!portmaster/flatout2/gamedata/Savegame/options.cfg
+
+*.bfs
+*.exe
+*.dll
+*.sav
+portmaster/flatout2/fo2.aarch64
+portmaster/flatout2/shadercache/
+portmaster/flatout2/log*.txt
+portmaster/flatout2/mem*.txt
+portmaster/flatout2/.run.lock
+portmaster/flatout2/frame_cap.txt
+portmaster/flatout2/render_scale.txt
+
+# Prebuilt 95 MB upstream binary (distributed in GitHub Releases zip, not Git)
+prebuilt/
+
+# Build & release artifacts
+opt-build/
+dist/
+*.o
+*.zip
+*.sha256
+.DS_Store

@@ -1,0 +1,30 @@
+{
+  "version": 4,
+  "name": "flatout2.zip",
+  "items": [
+    "FlatOut 2.sh",
+    "FlatOut 2.png",
+    "flatout2"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "FlatOut 2",
+    "porter": ["manuelpllull", "ruslan-k"],
+    "desc": "FlatOut 2 (PC, Zoom Platform) statically recompiled to native ARM64 (v2.3.2), enhanced with the libfo2_d3d9opt Cortex-A35 GLES + NEON VP3 video optimizer plugin and tuned for R36S / ArchR (Wayland/Sway + Mali-G31) as well as ROCKNIX, dArkOS, and Knulli.",
+    "desc_md": null,
+    "inst": "Copy your PC FlatOut 2 game files (FlatOut2.exe, d3dx9_30.dll, filesystem, data.bfs, langpack.bfs, and zoom_platform.bfs if present) into ports/flatout2/gamedata/.",
+    "inst_md": null,
+    "genres": [
+      "racing"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": false,
+    "runtime": [],
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": "2.28"
+  }
+}
